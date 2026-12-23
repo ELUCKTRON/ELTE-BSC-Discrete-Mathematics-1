@@ -1,0 +1,85 @@
+# University material is not included.
+# (Written as two lines so single files can be allowed below; a plain "university/" would block that.)
+university/**
+!university/**/
+# University files that are included:
+!university/lectures/01-sets-and-logic-proof-logical-operators.pdf
+!university/lectures/01-sets-and-logic-proof-set-complement.pdf
+!university/lectures/01-sets-and-logic-proof-set-intersection.pdf
+!university/lectures/01-sets-and-logic-proof-set-union.pdf
+!university/lectures/01-sets-and-logic-proof-subset-anti-symmetry.pdf
+!university/lectures/01-sets-and-logic-proof-symmetric-difference.pdf
+!university/lectures/01-sets-and-logic-proof-union-distributes-over-intersection.pdf
+!university/lectures/02-relations-slide-15-example-explained.pdf
+!university/lectures/05-complex-numbers-algebraic-polar-proof-conjugation-and-absolute-value.pdf
+!university/practices/10-undirected-graphs-solutions-hungarian.pdf
+
+# Local working folders and originals
+_unsorted/
+_duplicates/
+*.original.*
+
+# Videos never go to GitHub
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wmv
+*.m4v
+
+# Local organizer files
+.organizer-undo-*.json
+.study-state.json
+
+# Secrets, third-party libraries and build output (never uploaded)
+.env
+vendor/
+**/storage/framework/
+**/storage/logs/
+bin/
+obj/
+.vs/
+node_modules/
+__pycache__/
+.pixi/
+.idea/
+target/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.exe
+*.class
+*.o
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.s3db
+*.sl3
+*.mdb
+*.accdb
+*.mdf
+*.ldf
+*.ndf
+*.frm
+*.ibd
+*.dump
+*.dmp
+*.kdbx
+*.mv.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-journal
+._*
+
+# University papers that are not included
+exams/midterm-test-a-2023-unsolved.pdf
+
+# Local check files (not uploaded)
+SECURITY.md
+.security-check.json
