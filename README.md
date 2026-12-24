@@ -61,7 +61,7 @@ The number of a class is also the number at the start of the file names, so ever
 |:---:|---|---|
 | **01** | [Sets and Logic](<lectures/01-sets-and-logic.pdf>) | [Sets and Logic](<practices/01-sets-and-logic.pdf>) |
 | **02** | [Relations](<lectures/02-relations.pdf>) | [Relations](<practices/02-relations.pdf>) |
-| **03** | [Relation properties equivalence notes](<lectures/03-relation-properties-equivalence-notes.pdf>) | [Relation Properties and Equivalence](<practices/03-relation-properties-equivalence.pdf>) |
+| **03** | [Relation Properties, Equivalence and Partitions (notes)](<lectures/03-relation-properties-equivalence-notes.pdf>) | [Relation Properties and Equivalence](<practices/03-relation-properties-equivalence.pdf>) |
 | **04** | – | [Partial Orders and Functions](<practices/04-partial-orders-functions.pdf>) |
 | **05** | [Complex Numbers: Algebraic and Polar Form](<lectures/05-complex-numbers-algebraic-polar.pdf>) | [Complex Numbers: Algebraic and Polar Form](<practices/05-complex-numbers-algebraic-polar.pdf>) |
 | **06** | – | [Complex Numbers: Geometry and Roots of Unity](<practices/06-complex-numbers-geometry-roots-of-unity.pdf>) |

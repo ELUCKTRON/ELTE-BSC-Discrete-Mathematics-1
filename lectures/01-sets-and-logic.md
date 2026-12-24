@@ -118,7 +118,7 @@ Proof idea: write both differences with complements, distribute, simplify using 
 > **Example.** $`\{1,2,3\}\triangle\{2,3,4\}=\{1,4\}`$, and indeed $`\{1,2,3,4\}\setminus\{2,3\}=\{1,4\}`$.
 
 ## Power set
-> **Definition (power set).** $2^A$ (or $\mathcal{P}(A)$) is the set of all subsets of $A$.
+> **Definition (power set).** $2^A$ (or $`\mathcal{P}(A)`$) is the set of all subsets of $A$.
 
 > **Example.** $`2^{\{a,b\}}=\{\emptyset,\{a\},\{b\},\{a,b\}\}`$, and $`2^{\emptyset}=\{\emptyset\}`$ (one element, not empty).
 
